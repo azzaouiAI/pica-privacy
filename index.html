@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité – PICA</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1a1a1a; background: #f9fafb; }
+    .container { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+    header { text-align: center; margin-bottom: 48px; }
+    .logo { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+    .logo-icon { width: 48px; height: 48px; background: #10B981; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 800; font-size: 18px; }
+    h1 { font-size: 28px; font-weight: 700; color: #111; margin-bottom: 8px; }
+    .subtitle { color: #6b7280; font-size: 15px; }
+    .date { display: inline-block; background: #ecfdf5; color: #065f46; font-size: 13px; padding: 4px 12px; border-radius: 20px; margin-top: 12px; }
+    section { background: white; border-radius: 12px; padding: 28px; margin-bottom: 16px; border: 1px solid #e5e7eb; }
+    h2 { font-size: 17px; font-weight: 700; color: #111; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 2px solid #10B981; display: flex; align-items: center; gap: 8px; }
+    h2 .icon { font-size: 20px; }
+    p { font-size: 15px; line-height: 1.7; color: #374151; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 12px 0; padding-left: 0; list-style: none; }
+    ul li { font-size: 15px; color: #374151; line-height: 1.6; padding: 4px 0 4px 24px; position: relative; }
+    ul li::before { content: "✓"; position: absolute; left: 0; color: #10B981; font-weight: 700; }
+    .highlight { background: #ecfdf5; border-left: 4px solid #10B981; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 12px 0; }
+    .contact-box { background: #f0fdf4; border: 1px solid #86efac; border-radius: 10px; padding: 18px; text-align: center; }
+    .contact-box a { color: #059669; font-weight: 600; text-decoration: none; }
+    footer { text-align: center; margin-top: 40px; color: #9ca3af; font-size: 13px; }
+    .lang-switch { text-align: right; margin-bottom: 16px; }
+    .lang-switch a { color: #10B981; font-size: 14px; text-decoration: none; font-weight: 500; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="logo">
+        <div class="logo-icon">P</div>
+        <span style="font-size:22px;font-weight:800;color:#111;">PICA</span>
+      </div>
+      <h1>Politique de confidentialité</h1>
+      <p class="subtitle">Application d'analyse de contrats par intelligence artificielle</p>
+      <span class="date">Dernière mise à jour : 16 juin 2026</span>
+    </header>
+
+    <section>
+      <h2><span class="icon">📋</span> Introduction</h2>
+      <p>Innovax ("nous", "notre") s'engage à protéger la vie privée des utilisateurs de l'application <strong>PICA – Analyse Contrats Maroc</strong>. Cette politique décrit comment nous collectons, utilisons et protégeons vos données personnelles, conformément à la <strong>Loi 09-08</strong> relative à la protection des personnes physiques à l'égard du traitement des données à caractère personnel au Maroc.</p>
+    </section>
+
+    <section>
+      <h2><span class="icon">📦</span> Données collectées</h2>
+      <p>Nous collectons uniquement les données nécessaires au fonctionnement de l'application :</p>
+      <ul>
+        <li><strong>Informations de compte :</strong> nom complet, adresse e-mail, numéro de téléphone</li>
+        <li><strong>Documents soumis :</strong> contrats et documents juridiques que vous uploadez pour analyse</li>
+        <li><strong>Données d'utilisation :</strong> nombre d'analyses effectuées, type d'abonnement</li>
+        <li><strong>Données techniques :</strong> token de notification push (FCM), identifiant d'appareil</li>
+      </ul>
+      <div class="highlight">
+        Nous ne collectons <strong>pas</strong> de données de localisation, ni de contacts téléphoniques, ni d'historique de navigation.
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="icon">🎯</span> Utilisation des données</h2>
+      <p>Vos données sont utilisées exclusivement pour :</p>
+      <ul>
+        <li>Analyser vos contrats grâce à l'intelligence artificielle</li>
+        <li>Vous envoyer des alertes sur vos contrats (échéances, renouvellements)</li>
+        <li>Gérer votre compte et votre abonnement</li>
+        <li>Vous contacter en cas de problème technique</li>
+        <li>Améliorer la qualité de nos analyses (données anonymisées uniquement)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="icon">🔒</span> Protection des données</h2>
+      <ul>
+        <li>Toutes les communications sont chiffrées via <strong>HTTPS/TLS</strong></li>
+        <li>Vos mots de passe sont hachés avec <strong>bcrypt</strong> et ne sont jamais stockés en clair</li>
+        <li>Les tokens d'authentification sont stockés de manière sécurisée sur votre appareil</li>
+        <li>Nos serveurs sont hébergés sur <strong>Fly.io</strong> (infrastructure sécurisée)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="icon">🤝</span> Partage des données</h2>
+      <p>Nous ne vendons, ne louons et ne partageons <strong>jamais</strong> vos données personnelles avec des tiers à des fins commerciales.</p>
+      <p>Vos documents sont transmis au service d'IA (<strong>OpenAI</strong>) uniquement pour effectuer l'analyse demandée. OpenAI ne conserve pas ces données après traitement, conformément à leur politique d'utilisation API.</p>
+    </section>
+
+    <section>
+      <h2><span class="icon">⏳</span> Conservation des données</h2>
+      <ul>
+        <li>Vos données de compte sont conservées tant que votre compte est actif</li>
+        <li>Vos contrats analysés sont conservés dans votre espace personnel</li>
+        <li>En cas de suppression de compte, toutes vos données sont effacées sous <strong>30 jours</strong></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="icon">⚖️</span> Vos droits</h2>
+      <p>Conformément à la Loi 09-08, vous disposez des droits suivants :</p>
+      <ul>
+        <li><strong>Droit d'accès :</strong> obtenir une copie de vos données personnelles</li>
+        <li><strong>Droit de rectification :</strong> corriger vos données inexactes</li>
+        <li><strong>Droit d'opposition :</strong> vous opposer au traitement de vos données</li>
+        <li><strong>Droit de suppression :</strong> demander la suppression de votre compte et données</li>
+      </ul>
+      <p>Pour exercer ces droits, contactez-nous à l'adresse ci-dessous.</p>
+    </section>
+
+    <section>
+      <h2><span class="icon">✉️</span> Contact</h2>
+      <div class="contact-box">
+        <p style="margin-bottom:8px;color:#374151;">Pour toute question relative à cette politique :</p>
+        <p><strong>Innovax</strong></p>
+        <p><a href="mailto:innovax.contact.ma@gmail.com">innovax.contact.ma@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Innovax · PICA – Analyse Contrats Maroc</p>
+      <p style="margin-top:6px;">Cette politique est régie par la Loi marocaine 09-08 sur la protection des données personnelles.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
